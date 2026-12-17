@@ -16,6 +16,16 @@ Link fixo da última versão: `https://github.com/nicolasnovis/baixador-releases
 
 Confira sempre com o `SHA256SUMS` da mesma versão.
 
-## App de desktop
+## App de desktop (equipe)
 
-Instaladores do app (Windows `.exe`, Mac `.dmg`) e o `latest.json` da atualização automática entram nas versões a partir da 0.2.
+**Como instalar e abrir na primeira vez: [GUIA.md](GUIA.md).**
+
+| Arquivo | Computador |
+|---|---|
+| `Baixador_<versão>_x64-setup.exe` | Windows |
+| `Baixador_<versão>_aarch64.dmg` | Mac com chip Apple (M1, M2…) |
+| `Baixador_<versão>_x64.dmg` | Mac com Intel |
+
+`latest.json`, `*.app.tar.gz` e `*.sig` são usados pela atualização automática do app; não precisa baixar.
+
+A release `ffmpeg-bins` guarda o ffmpeg que vai embutido no instalador (GPL; fonte em https://ffmpeg.org).
